@@ -2,7 +2,7 @@
 
 Estudante de **Ciência da Computação no Mackenzie** e **estagiário de Tecnologia no Bradesco BBI**.
 
-Antes da tecnologia, passei dois anos e meio nas operações de e-commerce da Petz, onde aprendi a resolver problemas de negócio com dados: dashboards em Power BI, consultas em SQL e investigação de inconsistências entre sistemas.
+Antes do Bradesco, passei dois anos e meio nas operações de e-commerce da Petz, onde aprendi a resolver problemas de negócio com dados: dashboards em Power BI, consultas em SQL e investigação de inconsistências entre sistemas.
 
 ## 🧰 Com o que trabalho
 
